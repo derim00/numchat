@@ -84,7 +84,7 @@ les partage pas, partage ce dépôt.
 
 ## Ce qu'il faut
 
-- Une NumWorks **N0120** ou **N0115** avec la version officielle **26.4.0**
+- Une NumWorks **N0120** ou **N0115** avec la version officielle **26.4.1**
   (testé ; d'autres versions peuvent afficher « OFFICIAL UPGRADE REQUIRED »)
 - Un câble USB qui transfère les données (pas seulement la charge)
 - Un **Mac** (testé avec une calculatrice) ou un **PC Windows 10/11** (compilé
